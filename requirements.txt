@@ -1,0 +1,9 @@
+uvicorn
+fastapi
+pymongo
+pandas
+prophet
+streamlit
+transformers
+torch
+plotly
